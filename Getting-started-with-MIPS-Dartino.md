@@ -1,18 +1,18 @@
-## What to do first?
+# What to do first?
 
-### Install depot tools (to get gclient, git cl, and ninja)
+## Install depot tools (to get gclient, git cl, and ninja)
 
 Confirm git is installed. git 2.2.1+ recommended.
 
 Fetch depot tools
 
-`$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
+    $ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git
 
 Add depot_tools to your PATH:
 
 `$ export PATH='pwd'/depot_tools:"$PATH"`
 
-### Build qemu
+## Build qemu
 
 If you have already built the qemu skip this step.
 
@@ -23,13 +23,13 @@ Get the source:
 `$ ./configure`  
 `$ make -j8`  
 
-### Get MIPS cross-compilation toolchain:
+## Get MIPS cross-compilation toolchain:
 
 Suggest using Codescape SDK 2015.06-05.
 
 `$ wget http://codescape-mips-sdk.imgtec.com/components/toolchain/2015.06-05/Codescape.GNU.Tools.Package.2015.06-05.for.MIPS.MTI.Linux.CentOS-5.x86_64.tar.gz`
 
-### Install and setup binfmt misc to run MIPS little endian binaries:
+## Install and setup binfmt misc to run MIPS little endian binaries:
 
 Install the binfmt misc package on Ubuntu 14.04 with the following command:
 
@@ -54,18 +54,18 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 
 `$ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static`
 
-### Getting the Sources
+## Getting the Sources
 
 `$ mkdir dartino`  
 `$ cd dartino`  
 `$ fetch dartino` 
 `$ cd sdk`
 
-### Updating your checkout
+## Updating your checkout
 
 `$ git checkout <id>`
 
-### Get MIPS related changes
+## Get MIPS related changes
 
 `$ git checkout -b mips`  
 `$ git remote add`  
@@ -73,13 +73,13 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 `$ git branch 'set-upstream-to=alt/master mips`  
 `$ git pull`
 
-### Set up cross-compilation environment
+## Set up cross-compilation environment
 
 `$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`  
 `$ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1`  
 `$ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
 
-### Build Dartino for MIPS (cross-compiling for MIPS)
+## Build Dartino for MIPS (cross-compiling for MIPS)
 
 `$ ninja -t clean`  
 `$ ninja`  
