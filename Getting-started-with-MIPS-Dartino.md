@@ -27,23 +27,23 @@ Get the source:
 
 Suggest using Codescape SDK 2015.06-05.
 
-`$ wget http://codescape-mips-sdk.imgtec.com/components/toolchain/2015.06-05/Codescape.GNU.Tools.Package.2015.06-05.for.MIPS.MTI.Linux.CentOS-5.x86_64.tar.gz`
+    $ wget http://codescape-mips-sdk.imgtec.com/components/toolchain/2015.06-05/Codescape.GNU.Tools.Package.2015.06-05.for.MIPS.MTI.Linux.CentOS-5.x86_64.tar.gz
 
 ## Install and setup binfmt misc to run MIPS little endian binaries:
 
 Install the binfmt misc package on Ubuntu 14.04 with the following command:
 
-`$ sudo apt-get install binfmt-support`
+    $ sudo apt-get install binfmt-support
 
 Write a script to run MIPS32 little endian binaries. Replace the base variable with your path to where you
 installed Codescape SDK 2015.06-05 and replace the qemu variable with the path to the mips32-linux-user/qemu-
 mips32 previously built QEMU binary.
 
-`#!/bin/bash`
+    #!/bin/bash
 
-`qemu=/path/to/qemu/mipsel-linux-user/qemu-mipsel`
+    qemu=/path/to/qemu/mipsel-linux-user/qemu-mipsel
 
-`exec $qemu $*`
+    exec $qemu $*
 
 The script should be able to take a MIPS32 little endian binary and all it's options and run it under QEMU.
 A simple test is to cross compile "hello world" for MIPS32 little endian. Then, use your script to see that it
@@ -52,40 +52,40 @@ correctly prints out "hello, world".
 Setup binfmt misc to run your script when the kernel detects it's trying to run a MIPS32 little endian binary.
 Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 little endian script:
 
-`$ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static`
+    $ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static
 
 ## Getting the Sources
 
-`$ mkdir dartino`  
-`$ cd dartino`  
-`$ fetch dartino` 
-`$ cd sdk`
+    $ mkdir dartino
+    $ cd dartino
+    $ fetch dartino
+    $ cd sdk
 
 ## Updating your checkout
 
-`$ git checkout <id>`
+    $ git checkout <id>
 
 ## Get MIPS related changes
 
-`$ git checkout -b mips`  
-`$ git remote add`  
-`$ git fetch -progress -prune alt https://github.com/petar-jovanovic/sdk.git`  
-`$ git branch 'set-upstream-to=alt/master mips`  
-`$ git pull`
+    $ git checkout -b mips
+    $ git remote add
+    $ git fetch -progress -prune alt https://github.com/petar-jovanovic/sdk.git
+    $ git branch 'set-upstream-to=alt/master mips
+    $ git pull
 
 ## Set up cross-compilation environment
 
-`$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`  
-`$ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1`  
-`$ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
+    $ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH
+    $ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1
+    $ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib
 
 ## Build Dartino for MIPS (cross-compiling for MIPS)
 
-`$ ninja -t clean`  
-`$ ninja`  
-`$ ninja -C out/DebugXMIPS -t clean`  
-`$ ninja -C out/DebugXMIPS`
+    $ ninja -t clean
+    $ ninja
+    $ ninja -C out/DebugXMIPS -t clean
+    $ ninja -C out/DebugXMIPS
 
 Test Dartino for MIPS
 
-`$ tools/test.py -build-before-testing=0 -run-gclient-hooks=0 -axmips`
+    $ tools/test.py -build-before-testing=0 -run-gclient-hooks=0 -axmips
