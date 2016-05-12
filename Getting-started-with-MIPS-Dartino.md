@@ -10,9 +10,13 @@ Fetch depot tools:
 Add depot_tools to your PATH:
 
 `$ export PATH='pwd'/depot_tools:"$PATH"`
+
 Build qemu:
+
 If you have already built the qemu skip this step.
+
 Get the source:
+
 `$ git clone git://git.qemu-project.org/qemu.git`
 `$ cd qemu`
 `$ ./configure`
