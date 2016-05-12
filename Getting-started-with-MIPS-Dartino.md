@@ -66,7 +66,7 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
     $ git checkout -b mips-dev
     $ git remote add alt https://github.com/petar-jovanovic/sdk.git
     $ git fetch --progress --prune alt 
-    $ git branch --set-upstream-to=alt/master mips-dev
+    $ git branch --set-upstream-to=alt/mips-dev
     $ git pull
 
 ## Set up cross-compilation environment
