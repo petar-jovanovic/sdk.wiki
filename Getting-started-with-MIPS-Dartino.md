@@ -17,13 +17,13 @@ If you have already built the qemu skip this step.
 
 Get the source:
 
-`$ git clone git://git.qemu-project.org/qemu.git
+`$ git clone git://git.qemu-project.org/qemu.git`
 
-$ cd qemu
+`$ cd qemu`
 
-$ ./configure
+`$ ./configure`
 
-$ make -j8`
+`$ make -j8`
 
 Get MIPS cross-compilation toolchain:
 
@@ -36,17 +36,24 @@ Install and setup binfmt misc to run MIPS little endian binaries:
 Install the binfmt misc package on Ubuntu 14.04 with the following command:
 
 `$ sudo apt-get install binfmt-support`
+
 Write a script to run MIPS32 little endian binaries. Replace the base variable with your path to where you
 installed Codescape SDK 2015.06-05 and replace the qemu variable with the path to the mips32-linux-user/qemu-
 mips32 previously built QEMU binary.
+
 `#!/bin/bash`
+
 `qemu=/path/to/qemu/mipsel-linux-user/qemu-mipsel`
+
 `exec $qemu $*`
+
 The script should be able to take a MIPS32 little endian binary and all it's options and run it under QEMU.
 A simple test is to cross compile "hello world" for MIPS32 little endian. Then, use your script to see that it
 correctly prints out "hello, world".
+
 Setup binfmt misc to run your script when the kernel detects it's trying to run a MIPS32 little endian binary.
 Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 little endian script:
+
 `$ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --`
 `magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08'`
 `--mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\`
