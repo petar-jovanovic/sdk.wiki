@@ -63,10 +63,10 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 
 ## Get MIPS related changes and update your checkout
 
-    $ git checkout -b mips
-    $ git remote add
-    $ git fetch --progress --prune alt https://github.com/petar-jovanovic/sdk.git
-    $ git branch --set-upstream-to=alt/master mips
+    $ git checkout -b mips-dev
+    $ git remote add alt https://github.com/petar-jovanovic/sdk.git
+    $ git fetch --progress --prune alt 
+    $ git branch --set-upstream-to=alt/master mips-dev
     $ git pull
 
 ## Set up cross-compilation environment
@@ -84,4 +84,4 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 
 Test Dartino for MIPS
 
-    $ tools/test.py -build-before-testing=0 -run-gclient-hooks=0 -axmips
+    $ tools/test.py --build-before-testing=0 --run-gclient-hooks=0 -axmips
