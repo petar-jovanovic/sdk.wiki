@@ -61,16 +61,12 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
     $ fetch dartino
     $ cd sdk
 
-## Updating your checkout
-
-    $ git checkout <id>
-
-## Get MIPS related changes
+## Get MIPS related changes and update your checkout
 
     $ git checkout -b mips
     $ git remote add
-    $ git fetch -progress -prune alt https://github.com/petar-jovanovic/sdk.git
-    $ git branch 'set-upstream-to=alt/master mips
+    $ git fetch --progress --prune alt https://github.com/petar-jovanovic/sdk.git
+    $ git branch --set-upstream-to=alt/master mips
     $ git pull
 
 ## Set up cross-compilation environment
