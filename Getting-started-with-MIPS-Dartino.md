@@ -41,24 +41,31 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 `$ cd sdk`
 6. Updating your checkout:
 `$ git checkout <id>`
-7. Get MIPS related changes:
+
+7. Get MIPS related changes
+
 `$ git checkout -b mips`
 `$ git remote add`
-`$ git fetch progress prune alt username@drina:/proot/mips/dart/repo/dartino_new/sdk/`
-`$ git branch set-upstream-to=alt/master mips`
+`$ git fetch -progress -prune alt https://github.com/petar-jovanovic/sdk.git`
+`$ git branch 'set-upstream-to=alt/master mips`
 `$ git pull`
+
 8. Set up cross-compilation environment:
+
 `$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`
 `$ export`
 `LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1`
 `$ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-`
 `hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-`
 `hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
-9. Building Dartino for MIPS (cross-compiling for MIPS):
+
+9. Build Dartino for MIPS (cross-compiling for MIPS)
+
 `$ ninja -t clean`
 `$ ninja`
 `$ ninja -C out/DebugXMIPS -t clean`
 `$ ninja -C out/DebugXMIPS`
-10. Testing Dartino for MIPS:
-`$ tools/test.py build-before-testing=0 run-gclient-hooks=0 -axmips`
 
+10. Test Dartino for MIPS
+
+`$ tools/test.py -build-before-testing=0 -run-gclient-hooks=0 -axmips`
