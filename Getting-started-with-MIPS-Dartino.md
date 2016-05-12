@@ -3,7 +3,7 @@
 Install depot tools (to get gclient, git cl, and ninja):
 Confirm git is installed. git 2.2.1+ recommended.
 
-Fetch depot tools (Test):
+Fetch depot tools:
 
 `$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 Add depot_tools to your PATH:
