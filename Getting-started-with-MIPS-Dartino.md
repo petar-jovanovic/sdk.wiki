@@ -52,18 +52,13 @@ correctly prints out "hello, world".
 Setup binfmt misc to run your script when the kernel detects it's trying to run a MIPS32 little endian binary.
 Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 little endian script:
 
-`$ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08'`
-`--mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\`
-`xfe\xff\xff' --credentials yes --package qemu-user-static`
+`$ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static`
 
 ### Getting the Sources
 
-`$ mkdir dartino`
-
-`$ cd dartino`
-
-`$ fetch dartino`
-
+`$ mkdir dartino`  
+`$ cd dartino`  
+`$ fetch dartino` 
 `$ cd sdk`
 
 ### Updating your checkout
@@ -72,38 +67,23 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 
 ### Get MIPS related changes
 
-`$ git checkout -b mips`
-
-`$ git remote add`
-
-`$ git fetch -progress -prune alt https://github.com/petar-jovanovic/sdk.git`
-
-`$ git branch 'set-upstream-to=alt/master mips`
-
+`$ git checkout -b mips`  
+`$ git remote add`  
+`$ git fetch -progress -prune alt https://github.com/petar-jovanovic/sdk.git`  
+`$ git branch 'set-upstream-to=alt/master mips`  
 `$ git pull`
 
 ### Set up cross-compilation environment
 
-`$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`
-
-`$ export`
-
-`LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1`
-
-`$ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-`
-
-`hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-`
-
-`hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
+`$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`  
+`$ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1` 
+`$ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
 
 ### Build Dartino for MIPS (cross-compiling for MIPS)
 
-`$ ninja -t clean`
-
-`$ ninja`
-
-`$ ninja -C out/DebugXMIPS -t clean`
-
+`$ ninja -t clean`  
+`$ ninja`  
+`$ ninja -C out/DebugXMIPS -t clean`  
 `$ ninja -C out/DebugXMIPS`
 
 Test Dartino for MIPS
