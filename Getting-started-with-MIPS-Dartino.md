@@ -19,11 +19,11 @@ Get the source:
 
 `$ git clone git://git.qemu-project.org/qemu.git`
 
-`$ cd qemu`
+$ cd qemu
 
-`$ ./configure`
+$ ./configure
 
-`$ make -j8`
+$ make -j8`
 
 Get MIPS cross-compilation toolchain:
 
