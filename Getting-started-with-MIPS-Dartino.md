@@ -1,6 +1,7 @@
 ## What to do first?
 
 Install depot tools (to get gclient, git cl, and ninja):
+
 Confirm git is installed. git 2.2.1+ recommended.
 
 Fetch depot tools:
