@@ -1,5 +1,3 @@
-## Getting started with MIPS Dartino
-
 ## What to do first?
 
 1. Install depot tools (to get gclient, git cl, and ninja):
