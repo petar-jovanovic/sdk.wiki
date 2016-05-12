@@ -8,7 +8,8 @@ Fetch depot tools:
 `$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 
 Add depot_tools to your PATH:
-`$ export PATH=`pwd`/depot_tools:"$PATH"`
+
+`$ export PATH='pwd'/depot_tools:"$PATH"`
 Build qemu:
 If you have already built the qemu skip this step.
 Get the source:
