@@ -17,7 +17,7 @@ If you have already built the qemu skip this step.
 
 Get the source:
 
-`$ git clone git://git.qemu-project.org/qemu.git`
+`$ git clone git://git.qemu-project.org/qemu.git
 
 $ cd qemu
 
