@@ -82,6 +82,6 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
     $ ninja -C out/DebugXMIPS -t clean
     $ ninja -C out/DebugXMIPS
 
-Test Dartino for MIPS
+## Test Dartino for MIPS
 
     $ tools/test.py --build-before-testing=0 --run-gclient-hooks=0 -axmips
