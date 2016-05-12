@@ -1,10 +1,10 @@
 ## What to do first?
 
-### Install depot tools (to get gclient, git cl, and ninja):
+### Install depot tools (to get gclient, git cl, and ninja)
 
 Confirm git is installed. git 2.2.1+ recommended.
 
-Fetch depot tools:
+Fetch depot tools
 
 `$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 
@@ -12,7 +12,7 @@ Add depot_tools to your PATH:
 
 `$ export PATH='pwd'/depot_tools:"$PATH"`
 
-Build qemu:
+### Build qemu
 
 If you have already built the qemu skip this step.
 
@@ -26,13 +26,13 @@ Get the source:
 
 `$ make -j8`
 
-Get MIPS cross-compilation toolchain:
+### Get MIPS cross-compilation toolchain:
 
 Suggest using Codescape SDK 2015.06-05.
 
 `$ wget http://codescape-mips-sdk.imgtec.com/components/toolchain/2015.06-05/Codescape.GNU.Tools.Package.2015.06-05.for.MIPS.MTI.Linux.CentOS-5.x86\_64.tar.gz`
 
-Install and setup binfmt misc to run MIPS little endian binaries:
+### Install and setup binfmt misc to run MIPS little endian binaries:
 
 Install the binfmt misc package on Ubuntu 14.04 with the following command:
 
@@ -60,7 +60,7 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 `--mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\`
 `xfe\xff\xff' --credentials yes --package qemu-user-static`
 
-Getting the Sources
+### Getting the Sources
 
 `$ mkdir dartino`
 
@@ -70,11 +70,11 @@ Getting the Sources
 
 `$ cd sdk`
 
-Updating your checkout
+### Updating your checkout
 
 `$ git checkout <id>`
 
-Get MIPS related changes
+### Get MIPS related changes
 
 `$ git checkout -b mips`
 
@@ -86,7 +86,7 @@ Get MIPS related changes
 
 `$ git pull`
 
-Set up cross-compilation environment
+### Set up cross-compilation environment
 
 `$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`
 
@@ -100,7 +100,7 @@ Set up cross-compilation environment
 
 `hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
 
-Build Dartino for MIPS (cross-compiling for MIPS)
+### Build Dartino for MIPS (cross-compiling for MIPS)
 
 `$ ninja -t clean`
 
