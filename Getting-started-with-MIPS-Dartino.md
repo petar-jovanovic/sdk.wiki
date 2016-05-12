@@ -76,7 +76,7 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 ### Set up cross-compilation environment
 
 `$ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH`  
-`$ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1` 
+`$ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1`  
 `$ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib`
 
 ### Build Dartino for MIPS (cross-compiling for MIPS)
