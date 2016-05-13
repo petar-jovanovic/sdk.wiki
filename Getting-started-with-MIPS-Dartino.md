@@ -6,7 +6,6 @@ If you have already installed following packages skip this step:
 
     $ sudo dpkg --add-architecture i386
     $ sudo apt-get update
-    $ sudo apt-get install linux-libc-dev:i386 gcc-4.8-arm-linux-gnueabihf g++-4.8-arm-linux-gnueabihf
     $ sudo apt-get install gcc-multilib
     $ sudo apt-get install g++-multilib
     $ sudo apt-get install lib32stdc++6
