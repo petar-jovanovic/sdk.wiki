@@ -6,7 +6,7 @@ If you have already installed following packages skip this step:
 
     $ sudo dpkg --add-architecture i386
     $ sudo apt-get update
-    $ sudo apt-get install gcc-multilib g++-multilib  <sup>[1](#why_i386)</sup>
+    $ sudo apt-get install gcc-multilib g++-multilib
     $ sudo apt-get install lib32stdc++6
 
 ### Install depot tools (to get gclient, git cl, and ninja)
@@ -108,5 +108,3 @@ If binfmt is configured correctly, you should be able to run this program:
 ## Test Dartino for MIPS
 
     $ tools/test.py --build-before-testing=0 --run-gclient-hooks=0 -axmips
-
-<a name="why_i386">1</a>: Comment.
