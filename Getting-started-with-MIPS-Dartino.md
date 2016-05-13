@@ -47,7 +47,7 @@ Write a script (mips32_qemu.sh) to run MIPS32 little endian binaries.Replace the
 
     exec $qemu $*
 
-Change access permissions of a script:
+Change the access permissions of a script:
 
     $ sudo chmod +x /path/to/mips32_qemu.sh
 
