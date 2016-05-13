@@ -16,6 +16,10 @@ Add depot_tools to your PATH:
 
 If you have already built the qemu skip this step.
 
+Install required packages:
+
+    $ sudo apt-get install git libglib2.0-dev libfdt-dev libpixman-1-dev zlib1g-dev
+
 Get the source:
 
     $ git clone git://git.qemu-project.org/qemu.git
