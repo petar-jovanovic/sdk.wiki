@@ -60,6 +60,14 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 
     $ sudo update-binfmts --install mipsel-qemu /path/to/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static
 
+Build hello_world.c for MIPS:
+
+    $ /path/to/Codescape/SDK/2015.06-05/bin/mips-mti-linux-gcc -EL -static -o hello hello_world.c
+
+If binfmt is configured correctly, you should be able to run this program:
+
+    $ ./hello
+
 ## Getting the Sources
 
     $ mkdir dartino
