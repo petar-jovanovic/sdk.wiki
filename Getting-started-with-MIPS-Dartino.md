@@ -35,7 +35,7 @@ Install the binfmt misc package on Ubuntu 14.04 with the following command:
 
     $ sudo apt-get install binfmt-support
 
-Write a script to run MIPS32 little endian binaries.Replace the qemu variable with the path to the mipsel-linux-user/qemu-mipsel previously built QEMU binary.
+Write a script (mips32_qemu.sh) to run MIPS32 little endian binaries.Replace the qemu variable with the path to the mipsel-linux-user/qemu-mipsel previously built QEMU binary.
 
     #!/bin/bash
 
