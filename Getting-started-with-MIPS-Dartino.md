@@ -62,7 +62,7 @@ Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 l
 
 Build hello_world.c for MIPS:
 
-    $ /path/to/Codescape/SDK/2015.06-05/bin/mips-mti-linux-gcc -EL -static -o hello hello_world.c
+    $ /path/to/Codescape/SDK/2015.06-05/bin/mips-mti-linux-gnu-gcc -EL -static -o hello hello_world.c
 
 If binfmt is configured correctly, you should be able to run this program:
 
