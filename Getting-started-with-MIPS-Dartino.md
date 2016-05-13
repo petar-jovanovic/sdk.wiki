@@ -50,7 +50,7 @@ correctly prints out "hello, world".
 Setup binfmt misc to run your script when the kernel detects it's trying to run a MIPS32 little endian binary.
 Here is the command to setup binfmt for MIPS32 little endian using your MIPS32 little endian script:
 
-    $ sudo update-binfmts --install mipsel-qemu /path/to/binfmts/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static
+    $ sudo update-binfmts --install mipsel-qemu /path/to/mips32_qemu.sh --magic '\x7fELF\x01\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x08' --mask '\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff' --credentials yes --package qemu-user-static
 
 ## Getting the Sources
 
