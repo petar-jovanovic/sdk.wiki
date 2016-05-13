@@ -1,6 +1,6 @@
-# What to do first?
+## What to do first?
 
-## Prerequisites
+### Prerequisites
 
 If you have already installed following packages skip this step:
 
@@ -11,7 +11,7 @@ If you have already installed following packages skip this step:
     $ sudo apt-get install g++-multilib
     $ sudo apt-get install lib32stdc++6
 
-## Install depot tools (to get gclient, git cl, and ninja)
+### Install depot tools (to get gclient, git cl, and ninja)
 
 Confirm git is installed. git 2.2.1+ recommended.
 
