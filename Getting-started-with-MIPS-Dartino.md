@@ -10,7 +10,7 @@ Fetch depot tools
 
 Add depot_tools to your PATH:
 
-    $ export PATH=/path/to/Codescape/SDK/2015.06-05/bin/:$PATH
+    $ export PATH=`pwd`/depot_tools:"$PATH
 
 ## Build qemu
 
@@ -85,7 +85,7 @@ If binfmt is configured correctly, you should be able to run this program:
 
 ## Set up cross-compilation environment
 
-    $ export PATH=/path/to/Codescape/SDK/2015.06-05:$PATH
+    $ export PATH=/path/to/Codescape/SDK/2015.06-05/bin/:$PATH
     $ export LDSO_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib/ld.so.1
     $ export LD_R_PATH=/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/lib:/path/to/Codescape/SDK/2015.06-05/sysroot/mipsel-r2-hard/usr/lib:/path/to/Codescape/SDK/2015.06-05/mips-mti-linux-gnu/lib/mipsel-r2-hard/lib
 
