@@ -47,6 +47,10 @@ Write a script (mips32_qemu.sh) to run MIPS32 little endian binaries.Replace the
 
     exec $qemu $*
 
+Change access permissions of a script:
+
+    $ sudo chmod +x /path/to/mips32_qemu.sh
+
 The script should be able to take a MIPS32 little endian binary and all it's options and run it under QEMU.
 A simple test is to cross compile "hello world" for MIPS32 little endian. Then, use your script to see that it
 correctly prints out "hello, world".
