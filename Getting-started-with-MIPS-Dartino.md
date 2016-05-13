@@ -10,7 +10,7 @@ Fetch depot tools
 
 Add depot_tools to your PATH:
 
-    $ export PATH='pwd'/depot_tools:"$PATH"
+    $ export PATH=/path/to/Codescape/SDK/2015.06-05/bin/:$PATH
 
 ## Build qemu
 
