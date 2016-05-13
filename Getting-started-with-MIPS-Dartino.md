@@ -8,6 +8,7 @@ If you have already installed following packages skip this step:
     $ sudo apt-get update
     $ sudo apt-get install gcc-multilib g++-multilib
     $ sudo apt-get install lib32stdc++6
+* `linux-libc-dev:i386` <sup>[1](#why_i386)</sup>
 
 ### Install depot tools (to get gclient, git cl, and ninja)
 
