@@ -85,13 +85,9 @@ If binfmt is configured correctly, you should be able to run this program:
     $ fetch dartino
     $ cd sdk
 
-## Get MIPS related changes and update your checkout
+## Checkout the project to the commit that is last tested for the MIPS architecture:
 
-    $ git checkout -b mips-dev
-    $ git remote add alt https://github.com/petar-jovanovic/sdk.git
-    $ git fetch --progress --prune alt 
-    $ git branch --set-upstream-to=alt/mips-dev mips-dev
-    $ git pull
+    $ git checkout c65dc26
 
 ## Set up cross-compilation environment
 
